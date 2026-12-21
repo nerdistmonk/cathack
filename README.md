@@ -33,3 +33,6 @@ mkdir build && cd build
 ```
 cmake .. && make
 ```
+# Licensing and Credit
+
+Released under GPL2, designed by R.Shaklfrd and programmed by Google Gemini, with additional Q/A by Claude.
